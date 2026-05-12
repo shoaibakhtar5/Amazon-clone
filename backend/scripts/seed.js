@@ -12,7 +12,7 @@ const seedProducts = [
     discountPrice: 1099,
     category: 'Electronics',
     stock: 50,
-    images: ['https://via.placeholder.com/400?text=Galaxy+S24'],
+    images: ['https://images.unsplash.com/photo-1610945415295-d9bbf7ce2813?w=400&h=400&fit=crop'],
     rating: 4.5,
     numReviews: 324
   },
@@ -23,7 +23,7 @@ const seedProducts = [
     discountPrice: 2199,
     category: 'Electronics',
     stock: 30,
-    images: ['https://via.placeholder.com/400?text=MacBook+Pro'],
+    images: ['https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop'],
     rating: 4.8,
     numReviews: 512
   },
@@ -34,7 +34,7 @@ const seedProducts = [
     discountPrice: 349,
     category: 'Electronics',
     stock: 100,
-    images: ['https://via.placeholder.com/400?text=Sony+Headphones'],
+    images: ['https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop'],
     rating: 4.7,
     numReviews: 2103
   },
@@ -45,7 +45,7 @@ const seedProducts = [
     discountPrice: 99,
     category: 'Clothing',
     stock: 200,
-    images: ['https://via.placeholder.com/400?text=Nike+Air+Max'],
+    images: ['https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop'],
     rating: 4.4,
     numReviews: 1523
   },
@@ -56,18 +56,18 @@ const seedProducts = [
     discountPrice: 12.99,
     category: 'Books',
     stock: 500,
-    images: ['https://via.placeholder.com/400?text=Midnight+Library'],
+    images: ['https://images.unsplash.com/photo-1507842217343-583f7270bfba?w=400&h=400&fit=crop'],
     rating: 4.6,
     numReviews: 3421
   },
   {
-    name: 'DysonV15 Detect Vacuum',
+    name: 'Dyson V15 Detect Vacuum',
     description: 'Cordless vacuum with laser detection',
     price: 749,
     discountPrice: 649,
     category: 'Home',
     stock: 25,
-    images: ['https://via.placeholder.com/400?text=Dyson+Vacuum'],
+    images: ['https://images.unsplash.com/photo-1584622614875-2953067881c7?w=400&h=400&fit=crop'],
     rating: 4.8,
     numReviews: 892
   },
@@ -78,7 +78,7 @@ const seedProducts = [
     discountPrice: 299,
     category: 'Home',
     stock: 80,
-    images: ['https://via.placeholder.com/400?text=Dutch+Oven'],
+    images: ['https://images.unsplash.com/photo-1578500494198-246f612d03b3?w=400&h=400&fit=crop'],
     rating: 4.9,
     numReviews: 2341
   },
@@ -89,7 +89,7 @@ const seedProducts = [
     discountPrice: 139,
     category: 'Clothing',
     stock: 150,
-    images: ['https://via.placeholder.com/400?text=Ultraboost'],
+    images: ['https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop'],
     rating: 4.5,
     numReviews: 892
   },
@@ -100,7 +100,7 @@ const seedProducts = [
     discountPrice: 13.50,
     category: 'Books',
     stock: 400,
-    images: ['https://via.placeholder.com/400?text=Atomic+Habits'],
+    images: ['https://images.unsplash.com/photo-1507842217343-583f7270bfba?w=400&h=400&fit=crop'],
     rating: 4.7,
     numReviews: 5234
   },
@@ -111,9 +111,31 @@ const seedProducts = [
     discountPrice: 949,
     category: 'Electronics',
     stock: 60,
-    images: ['https://via.placeholder.com/400?text=iPad+Pro'],
+    images: ['https://images.unsplash.com/photo-1533241749294-be0992fe1a52?w=400&h=400&fit=crop'],
     rating: 4.6,
     numReviews: 1834
+  },
+  {
+    name: 'Apple Watch Ultra',
+    description: 'Advanced fitness and health tracking smartwatch',
+    price: 799,
+    discountPrice: 699,
+    category: 'Electronics',
+    stock: 75,
+    images: ['https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop'],
+    rating: 4.7,
+    numReviews: 1456
+  },
+  {
+    name: 'Samsung QLED 65" TV',
+    description: '4K Smart TV with quantum dot technology',
+    price: 1299,
+    discountPrice: 999,
+    category: 'Electronics',
+    stock: 35,
+    images: ['https://images.unsplash.com/photo-1461961112989-37d7ce408e40?w=400&h=400&fit=crop'],
+    rating: 4.8,
+    numReviews: 2789
   }
 ];
 
